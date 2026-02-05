@@ -1,0 +1,29 @@
+[
+  {
+    "project": "Alpha-1",
+    "status": "Active",
+    "metrics": {
+      "velocity": 15,
+      "bugs": 2
+    },
+    "teamMembers": [ "Alice", "Bob", "Charlie" ]
+  },
+  {
+    "project": "Alpha-2",
+    "status": "Active",
+    "metrics": {
+      "velocity": 35,
+      "bugs": 33
+    },
+    "teamMembers": [ "Jerry", "James", "Joseph" ]
+  },
+  {
+    "project": "Alpha-3",
+    "status": "In-Active",
+    "metrics": {
+      "velocity": 50,
+      "bugs": 0
+    },
+    "teamMembers": [ "Tom", "Jackson", "Taz" ]
+  }
+]
